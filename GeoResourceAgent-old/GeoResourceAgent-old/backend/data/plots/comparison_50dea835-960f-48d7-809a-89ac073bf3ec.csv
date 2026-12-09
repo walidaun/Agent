@@ -1,0 +1,5 @@
+depth_m,depth_ft,kind,test,measured_mpa,measured_grad_kpa_m,in_model_interval,Formation,PP,PP_resid,PP_hydrostatic,PP_hydrostatic_resid,PP_eaton_sonic,PP_eaton_sonic_resid,PP_eaton_res,PP_eaton_res_resid,PP_bowers,PP_bowers_resid,PP_porosity,PP_porosity_resid,used_for_calibration,Sighmin,Sighmin_resid,Shmin_uniaxial,Shmin_uniaxial_resid,Shmin_orig,Shmin_orig_resid,Shmin_lowerNF,Shmin_lowerNF_resid
+373.9312,1226.8084,PP,RFT,3.6645,9.8,True,COLORADO,3.6668,0.0023,3.6668,0.0023,3.8111,0.1466,,,3.898,0.2335,3.2118,-0.4527,False,,,,,,,,
+766.5915,2515.0639,PP,MDT,8.0492,10.5,True,MANNVILLE,7.5175,-0.5317,7.5175,-0.5317,6.3586,-1.6906,,,5.3958,-2.6534,9.7498,1.7006,False,,,,,,,,
+570.2613,1870.9362,Shmin,DFIT,9.4663,16.6,True,SECOND WHITE SPECKS,,,,,,,,,,,,,True,10.907,1.4406,8.4925,-0.9738,11.4459,1.9796,7.6528,-1.8136
+962.9216,3159.1917,Shmin,XLOT,18.2955,19.0,True,ELLERSLIE,,,,,,,,,,,,,True,17.1929,-1.1026,14.0669,-4.2286,18.292,-0.0035,13.1826,-5.113

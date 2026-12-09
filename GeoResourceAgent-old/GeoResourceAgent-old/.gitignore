@@ -1,0 +1,23 @@
+# Python bytecode
+__pycache__/
+*.pyc
+*.pyo
+
+# ENV files (exclude .env)
+.env*
+!.env.example
+
+# Uploads directory
+backend/uploads/
+
+# Generated plots (facies, etc.) from MemAgent — never commit PNGs here
+backend/generated_plots/
+
+# Firebase
+firebase-debug.log
+
+# Jupyter notebooks
+*.ipynb
+
+# Uploaded files
+backend/uploaded_files/

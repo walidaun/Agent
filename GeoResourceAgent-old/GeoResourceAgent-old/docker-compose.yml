@@ -1,0 +1,25 @@
+services:
+  backend:
+    build:
+      context: .
+      dockerfile: backend/Dockerfile
+    ports:
+      - "8000:8000"
+    env_file:
+      - ./backend/.env
+    environment:
+      - FRONTEND_ORIGINS=http://localhost,http://localhost:80
+    volumes:
+      - ./backend/dev.db:/app/dev.db
+      - ./backend/data/plots:/app/data/plots
+      - ./backend/data/uploads:/app/data/uploads
+
+  frontend:
+    build:
+      context: ./frontend
+      args:
+        VITE_API_URL: http://localhost:8000
+    ports:
+      - "80:80"
+    depends_on:
+      - backend

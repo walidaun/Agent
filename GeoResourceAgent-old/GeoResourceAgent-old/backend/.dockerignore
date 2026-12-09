@@ -1,0 +1,12 @@
+**/__pycache__/
+**/*.pyc
+**/*.pyo
+backend/.env
+backend/dev.db
+backend/checkpoints.db
+backend/node_modules/
+backend/generated_plots/
+backend/uploaded_files/
+backend/data/
+backend/database/
+frontend/

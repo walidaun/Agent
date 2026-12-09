@@ -1,0 +1,115 @@
+@import "tailwindcss";
+
+html, body, #root, .App {
+  box-sizing: border-box;
+
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+
+/* 只让 track 透明，thumb 半透明 */
+.transparent-scrollbar::-webkit-scrollbar {
+  width: 8px;
+  background: transparent; /* 整体滚动条背景 */
+}
+.transparent-scrollbar::-webkit-scrollbar-track {
+  background: transparent; /* 轨道底色透明 */
+}
+.transparent-scrollbar::-webkit-scrollbar-thumb {
+  background: rgba(0,0,0,0.16); /* 把手半透明深色，适合白色底 */
+  border-radius: 8px;
+}
+
+/* Animated typing indicator (bouncing dots) */
+@keyframes typing-bounce {
+  0%, 60%, 100% { transform: translateY(0); }
+  30% { transform: translateY(-4px); }
+}
+.typing-dot {
+  display: inline-block;
+  width: 4px;
+  height: 4px;
+  margin: 0 1px;
+  background: currentColor;
+  border-radius: 50%;
+  animation: typing-bounce 1.4s ease-in-out infinite;
+}
+.typing-dot:nth-child(2) { animation-delay: 0.2s; }
+.typing-dot:nth-child(3) { animation-delay: 0.4s; }
+
+/* Agent message: clean markdown table styling (ChatGPT-like) */
+.chat-agent-prose table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 0.75em 0;
+  font-size: 0.9em;
+  border: 1px solid #e5e7eb;
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.05);
+}
+.chat-agent-prose thead {
+  background: #f3f4f6;
+}
+.chat-agent-prose th {
+  padding: 0.6rem 0.75rem;
+  text-align: left;
+  font-weight: 600;
+  color: #374151;
+  border-bottom: 2px solid #e5e7eb;
+}
+.chat-agent-prose td {
+  padding: 0.5rem 0.75rem;
+  border-bottom: 1px solid #e5e7eb;
+}
+.chat-agent-prose tbody tr:last-child td {
+  border-bottom: none;
+}
+.chat-agent-prose tbody tr:hover {
+  background: #f9fafb;
+}
+/* Horizontal scroll only — avoid nested vertical scroll inside the bubble */
+.chat-agent-prose .table-wrapper {
+  overflow-x: auto;
+  overflow-y: visible;
+  margin: 0.75em 0;
+  border-radius: 8px;
+  -webkit-overflow-scrolling: touch;
+  scrollbar-gutter: stable;
+}
+.chat-agent-prose .table-wrapper table {
+  margin: 0;
+  min-width: max(100%, 480px);
+}
+.chat-agent-prose h1, .chat-agent-prose h2, .chat-agent-prose h3 {
+  margin-top: 1em;
+  margin-bottom: 0.5em;
+  font-weight: 600;
+  line-height: 1.3;
+}
+.chat-agent-prose h1 { font-size: 1.35em; }
+.chat-agent-prose h2 { font-size: 1.2em; }
+.chat-agent-prose h3 { font-size: 1.1em; }
+.chat-agent-prose p {
+  margin-bottom: 0.75em;
+  line-height: 1.5;
+}
+.chat-agent-prose ul, .chat-agent-prose ol {
+  margin: 0.5em 0;
+  padding-left: 1.5em;
+}
+.chat-agent-prose strong {
+  font-weight: 600;
+}
+.chat-agent-prose img {
+  max-width: 100%;
+  height: auto;
+  border-radius: 6px;
+  margin: 0.5em 0;
+}

@@ -1,0 +1,42 @@
+{
+  "DEPT": {
+    "primary": ["DEPT", "DEPTH"],
+    "secondary": ["MD", "TDEP"],
+    "units": ["FT", "ft", "F", "f", "M", "m", "feet", "meters"]
+  },
+  "DT": {
+    "primary": ["DT", "DTCO", "DTC"],
+    "secondary": ["DT_E", "DTCOMP", "SLOW", "SLOWNESS", "AC", "DELTAT", "ACCO"],
+    "units": ["US/FT", "us/ft", "USEC/FT", "usec/ft"]
+  },
+  "DTS": {
+    "primary": ["DTS", "DTSM", "DTSH"],
+    "secondary": ["DTSC", "DTSD", "DT4S", "DTSF"],
+    "units": ["US/FT", "us/ft", "USEC/FT", "usec/ft"]
+  },
+  "RHOB": {
+    "primary": ["RHOB", "RHOZ", "DEN"],
+    "secondary": ["DENS", "RHOB_E", "DENB", "ZDEN", "DENC", "HRHOB"],
+    "units": ["G/CC", "g/cc", "g/cm3", "G/C3", "KG/M3", "kg/m3"]
+  },
+  "NPHI": {
+    "primary": ["NPHI", "PHIN", "NPOR"],
+    "secondary": ["NPHI_E", "CN", "TNPH", "NEUT", "CNC", "HNPHI"],
+    "units": ["V/V", "v/v", "frac", "decimal", "FRAC", "DEC"]
+  },
+  "GR": {
+    "primary": ["GR"],
+    "secondary": ["GAMMA", "GAM", "GR_E"],
+    "units": ["GAPI", "gapi", "API"]
+  },
+  "DPHI": {
+    "primary": ["DPHI", "DPHZ", "PHID", "DPOR"],
+    "secondary": ["DPHI_265_E", "DPHI_E", "DPHI_SAN", "DPHS", "SPHI_D"],
+    "units": ["V/V", "v/v", "frac", "decimal", "FRAC", "DEC"]
+  },
+  "RES": {
+    "primary": ["RT", "RD", "RDEP", "ILD", "LLD", "RESD"],
+    "secondary": ["RESD_E", "AT90", "AHT90", "RILD", "HDRS", "RLA5", "M2R9"],
+    "units": ["OHMM", "ohmm", "OHM.M", "ohm.m", "OHM-M", "ohm-m"]
+  }
+}
